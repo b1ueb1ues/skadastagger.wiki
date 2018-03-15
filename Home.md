@@ -1,4 +1,2 @@
 Welcome to the skadastagger wiki!
-a
-b
-c
+test edit
